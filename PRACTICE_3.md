@@ -25,5 +25,6 @@
 practice-3-git
 
 ## Название коммита
-
+d
 Add documentation for practice 3
+Работа выполнена с использованием GitHub Desktop
