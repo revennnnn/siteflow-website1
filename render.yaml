@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: siteflow-website
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: DATABASE_URL
+        sync: false
+      - key: ADMIN_USERNAME
+        value: siteadmin
+      - key: ADMIN_PASSWORD
+        sync: false

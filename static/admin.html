@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f4">
+  <title>Администрирование — SITEFLOW</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/site.css">
+  <script src="/static/admin.js" defer></script>
+</head>
+<body class="admin-body">
+  <div class="admin-shell">
+    <header class="topbar admin-topbar"><a class="brand" href="/"><span class="brand-mark"><span></span><span></span><span></span></span><span>SITEFLOW<span class="brand-dot">.</span></span></a><a href="/" class="back-site">← На сайт</a></header>
+    <main class="admin-main">
+      <div class="admin-title-row"><div><div class="eyebrow"><span class="eyebrow-dot"></span> ЗАКРЫТЫЙ РАЗДЕЛ</div><h1>Панель <span>управления.</span></h1><p>Здесь доступны все заявки и управление их статусами.</p></div><div class="admin-lock">⌑ <span>ADMIN ONLY</span></div></div>
+      <section class="admin-login-card" id="adminLoginSection">
+        <div class="login-symbol">⌑</div><div class="card-kicker">АВТОРИЗАЦИЯ</div><h2>Вход администратора</h2><p class="muted-copy">Введите учётные данные, созданные при первом запуске сервера.</p>
+        <form id="adminLoginForm" class="admin-login-form" novalidate><label class="field-label" for="adminUsername">Логин</label><input id="adminUsername" name="username" type="text" autocomplete="username" required><label class="field-label" for="adminPassword">Пароль</label><input id="adminPassword" name="password" type="password" autocomplete="current-password" required><button class="button button-dark button-submit" type="submit" id="adminLoginButton"><span>Войти в панель</span><span class="button-arrow">↗</span></button><div class="form-feedback" id="adminLoginFeedback" role="status" aria-live="polite"></div></form>
+      </section>
+      <section class="admin-dashboard" id="adminDashboard" hidden>
+        <div class="dashboard-toolbar"><div><div class="card-kicker">ВСЕ ЗАЯВКИ</div><h2>Заказы клиентов</h2><p class="muted-copy">Изменения статусов сразу сохраняются в базе данных.</p></div><div class="dashboard-actions"><button class="button button-outline" id="refreshOrders" type="button">↻ Обновить</button><button class="button button-dark" id="adminLogout" type="button">Выйти</button></div></div>
+        <div class="dashboard-stats" id="dashboardStats"></div>
+        <div class="orders-table-wrap"><table class="orders-table"><thead><tr><th>ЗАКАЗ</th><th>КЛИЕНТ / ЗАДАЧА</th><th>БЮДЖЕТ</th><th>СТАТУС</th><th>ДАТА</th></tr></thead><tbody id="adminOrdersBody"><tr><td colspan="5" class="table-empty">Загрузка заказов…</td></tr></tbody></table></div>
+        <div class="admin-footnote"><span>⌑</span> Данные заказов доступны только после авторизации администратора. Клиенты видят исключительно заказы по своим секретным ссылкам.</div>
+        <div class="form-feedback" id="adminGlobalFeedback" role="status" aria-live="polite"></div>
+      </section>
+    </main>
+    <footer class="footer admin-footer"><a class="brand footer-brand" href="/"><span class="brand-mark"><span></span><span></span><span></span></span><span>SITEFLOW<span class="brand-dot">.</span></span></a><span>Защищённая панель управления</span><span>© 2026</span></footer>
+  </div>
+</body>
+</html>
